@@ -1,0 +1,27 @@
+body {
+            background: #FFD1DC !;
+        }
+
+        .hidden {
+            display: none;
+        }
+body {
+    background: #FFD1DC;
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* 👈 en vez de center */
+}
+
+.container {
+    text-align: center;
+    margin-top: 10px; /* 👈 ajusta qué tan arriba quieres */
+}
+
+#mensaje {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #880e4f;
+}
